@@ -1,0 +1,96 @@
+html,
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.s1 {
+    background-color: white;
+    padding: 40px;
+
+}
+
+.d1 {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+}
+
+img {
+    border-radius: 20px;
+    width: 100%;
+    height: auto;
+
+
+}
+
+.h1 {
+    font-size: 40px;
+
+}
+
+.p1 {
+    font-size: 20px;
+    color: rgb(184, 173, 173);
+}
+.d-1{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+}
+
+.b1 {
+    background-color: rgb(41, 41, 202);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    width: 100px;
+
+}
+
+.b1:hover {
+    background-color: blue;
+}
+
+.s2 {
+    background-color: rgb(180, 138, 220);
+    padding: 20px;
+
+}
+
+.d3 {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+}
+
+.d4 {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.h2 {
+    font-size: 35px;
+
+
+}
+.p2{
+    font-size: 25px;
+color: rgb(184, 173, 173) ;
+
+}
+@media(min-width:770px){
+    .d1{
+        flex-direction: row;
+    }
+    .d3{
+        flex-direction: row;
+        
+    }
+}
